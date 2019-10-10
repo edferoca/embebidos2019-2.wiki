@@ -168,10 +168,33 @@ por ultimo en otro terminal insurreccionado a la ubicación del ejemplo
 esperamos un momento  y podremos ver como ahora se prende solo el led rojo.
 
 ![BIMX1](https://user-images.githubusercontent.com/47976279/66587229-9f5b1100-eb4f-11e9-95e8-f58f2fea8944.png)
-## Nuestra primera prueba con la BlackIceMx
+## Nuestra primera prueba con la BlackIceMX
 
+el proceso que se realiza a continuación se hace debido a la inexistencia de drivers en IceStudio par ala BlackIceMX.
 
 ### de IceStudio a IceStorm
+
+en el programa IceStudio con el proyecto que se realizo [anteriormente](https://github.com/edferoca/embebidos2019-2/wiki/instalación-herramientas-para-blackIce_mx#Instalación-de-iceStudio-y-primer-proyecto) se deben exportar dos archivos: el .v y el .pcf; para ello en la opción "Archivo" desplegamos la pestaña y en exportar damos clic a "Verilog" y a "PCF" para exportar a la carpeta que queramos .
+
+![icestudio12](https://user-images.githubusercontent.com/47976279/66587570-48a20700-eb50-11e9-8354-f0da2ce677b1.png)
+
+Antes de continuar, hay que copiar el archivo Makefile de los ejemplos para IceStorm en la carpeta de destino de exportación; usaremos el _Makefile_ de ejemplo para ayudarnos. En la carpeta destino debería haber:
+
+![icestorm1](https://user-images.githubusercontent.com/47976279/66588371-ee09aa80-eb51-11e9-9c3f-fc2c7d2f98fa.png)
+
+abrimos el archivo _Makefile_ y remplazamos los archivos.v y .pcf en el archivo, para el ejemplo debería quedar así: 
+
+![Makefile](https://user-images.githubusercontent.com/47976279/66588717-b3544200-eb52-11e9-8a3d-59169a289050.png)
+
+Solo falta cambiar el .PCF ya que esta armado para la BlackIceII [aqui](https://github.com/edferoca/embebidos2019-2/wiki/pines-de-la-BlackIceMX) puede ver y entender la organización de los pines de la BlackIceMX; por ahora solo remplazaremos el valor (marcado en blanco) por el numero **49** el cual pertenece a un led de la BlackIceMX
+
+![Pcf1](https://user-images.githubusercontent.com/47976279/66589104-6d4bae00-eb53-11e9-92a8-43c46cf29a71.png)
+
+**listo!!**  solo es hacer el ```make``` y subir el archivo como se hizo [anteriormente](https://github.com/edferoca/embebidos2019-2/wiki/instalación-herramientas-para-blackIce_mx#Nuestra-primera-prueba-con-la-BlackIceMx)
+
+
+![BIMX2](https://user-images.githubusercontent.com/47976279/66589755-d67ff100-eb54-11e9-8877-dc309ee4fc9b.png)
+
 
 ## Fuentes
 * Descargar python : https://docs.aws.amazon.com/es_es/cli/latest/userguide/install-linux-python.html
