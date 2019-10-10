@@ -102,10 +102,66 @@ Por ultimo en la opción de herramientas, se realizan los pasos de "verificar"(p
 ![icestudio11](https://user-images.githubusercontent.com/47976279/66581691-2d31fe80-eb46-11e9-8ad3-63f214b1145c.png)
 
 
-**IMPORTANTE**: si estuvieran los drivers para la BlackIceMX en IceStudio, aquí ya acabaría todo y veríamos en la fpga el programa funcionando, ya que no es así, hay que realizar otros pasos [AQUI](https://github.com/edferoca/embebidos2019-2/wiki/instalación-herramientas-para-blackIce_mx#de_IceStudio_a_IceStorm) mostrados.
+**IMPORTANTE**: si estuvieran los drivers para la BlackIceMX en IceStudio, aquí ya acabaría todo y veríamos en la fpga el programa funcionando, ya que no es así, hay que realizar otros pasos [AQUI](https://github.com/edferoca/embebidos2019-2/wiki/instalación-herramientas-para-blackIce_mx#Nuestra-primera-prueba-con-la-BlackIceMx) mostrados.
 
 ## Instalación de IceStorm y montar un ejemplo
+en esta sección se instalaran tres herramientas : IceStorm, Arachne-PNR y yosys; para esto necesitamos unos pre-requisitos. Abriremos una ventana de terminal y colocaremos el código
 
+```	
+		sudo apt-get install build-essential clang bison flex libreadline-dev gawk tcl-dev libffi-dev git mercurial graphviz xdot pkg-config python python3 libftdi-dev qt5-default python3-dev libboost-all-dev cmake libeigen3-dev
+```
+
+hora si se instalan las herramientas en una nueva terminal
+* _IceStorm_
+```	
+		git clone https://github.com/cliffordwolf/icestorm.git icestorm
+		cd icestorm
+		make -j8
+		sudo make install
+```	
+
+* _Arachne-pnr_
+```	
+		git clone https://github.com/cseed/arachne-pnr.git arachne-pnr
+		cd arachne-pnr
+		make -j8
+		sudo make install
+```	
+
+* _Yosys_
+```	
+		git clone https://github.com/cliffordwolf/yosys.git yosys
+		cd yosys
+		make -j8
+		sudo make install
+```	
+### Montar un ejemplo sobre la BlackIceMx
+
+para esta parte vamos a implementar un ejemplo que ya esta armado; en una ventana de terminal en la ubicación donde queremos guardar el ejemplo colocaremos el siguiente código
+```
+		git clone https://github.com/folknology/IceCore.git	
+```
+Ahora en el terminal nos dirigiremos a la ubicación del ejemplo , en este caso prender un led
+```
+		cd IceCore/Examples/blink	
+```
+
+una vez dentro de la carpeta escribiremos ```make``` esto con el fin de sintetizar los archivos y generar un archivo bitstram .bit.
+
+solo queda subir el archivo .bit a la BlackIceMX; para esto se usa  un nuevo terminal en el cual se colocara los siguientes comandos : 
+
+```
+		sudo bash
+		
+		
+		
+		
+```
+
+usermod -a -G tty yourUserName
+usermod -a -G dialout yourUserName
+stty -F /dev/ttyACM0 raw -echo
+cat /dev/ttyACM0
 ## Nuestra primera prueba con la BlackIceMx
 
 ### de IceStudio a IceStorm
@@ -115,3 +171,4 @@ Por ultimo en la opción de herramientas, se realizan los pasos de "verificar"(p
 * Descargar Xclip : https://blog.desdelinux.net/xclip-manipulando-el-portapapeles-desde-la-linea-de-comandos/
 * IceSTudio: https://icestudio.io
 * instalar paquetes .Appimage : https://ubunlog.com/instalar-paquete-appimage-ubuntu/
+* instalar de IceStorm y mas herramientas : https://github.com/folknology/IceCore/wiki/IceCore-Getting-Started
