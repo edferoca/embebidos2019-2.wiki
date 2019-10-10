@@ -102,7 +102,7 @@ Por ultimo en la opción de herramientas, se realizan los pasos de "verificar"(p
 ![icestudio11](https://user-images.githubusercontent.com/47976279/66581691-2d31fe80-eb46-11e9-8ad3-63f214b1145c.png)
 
 
-**IMPORTANTE**: si estuvieran los drivers para la BlackIceMX en IceStudio, aquí ya acabaría todo y veríamos en la fpga el programa funcionando, ya que no es así, hay que realizar otros pasos [AQUI](https://github.com/edferoca/embebidos2019-2/wiki/instalación-herramientas-para-blackIce_mx##de_IceStudio_a_IceStorm) mostrados.
+**IMPORTANTE**: si estuvieran los drivers para la BlackIceMX en IceStudio, aquí ya acabaría todo y veríamos en la fpga el programa funcionando, ya que no es así, hay que realizar otros pasos [AQUI](https://github.com/edferoca/embebidos2019-2/wiki/instalación-herramientas-para-blackIce_mx#de_IceStudio_a_IceStorm) mostrados.
 
 ## Instalación de IceStorm y montar un ejemplo
 
