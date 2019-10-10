@@ -152,17 +152,24 @@ solo queda subir el archivo .bit a la BlackIceMX; para esto se usa  un nuevo ter
 
 ```
 		sudo bash
-		
-		
-		
-		
+		usermod -a -G tty yourUserName
+		usermod -a -G dialout yourUserName
+		stty -F /dev/ttyACM0 raw -echo
+		cat /dev/ttyACM0
+```
+donde yourUserName es el nombre de su usuario de pc
+
+por ultimo en otro terminal insurreccionado a la ubicación del ejemplo
+
+```
+		cat chip.bin >/dev/ttyACM0
 ```
 
-usermod -a -G tty yourUserName
-usermod -a -G dialout yourUserName
-stty -F /dev/ttyACM0 raw -echo
-cat /dev/ttyACM0
+esperamos un momento  y podremos ver como ahora se prende solo el led rojo.
+
+![BIMX1](https://user-images.githubusercontent.com/47976279/66587229-9f5b1100-eb4f-11e9-95e8-f58f2fea8944.png)
 ## Nuestra primera prueba con la BlackIceMx
+
 
 ### de IceStudio a IceStorm
 
