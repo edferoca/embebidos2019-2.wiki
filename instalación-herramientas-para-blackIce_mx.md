@@ -68,13 +68,50 @@ tras esto y si es la primera ves que se hace , en la parte inferior de la aplica
 
 ![icestudio4](https://user-images.githubusercontent.com/47976279/66576809-f526bd80-eb3d-11e9-8404-2b8f413da457.png)
 
-IceStudio ya esta listo para ser usada. :1st_place_medal: 		
+IceStudio ya esta listo para ser usada. :1st_place_medal: 
+
+Ahora se realizara un pequeño armado (prender un led ) para que se entiedna como funciona IceStudio y como se complementa con IceStorm [mas adelante](https://github.com/edferoca/embebidos2019-2/wiki/instalación-herramientas-para-blackIce_mx#Nuestra-primera-prueba-con-la-BlackIceMx).
+ 
+Para ello usaremos las Herramientas  de IceStudio, en la parte superior de la aplicación :
+
+![icestudio5](https://user-images.githubusercontent.com/47976279/66578965-a713b900-eb41-11e9-94c6-f61bb469ce06.png)
+
+Escogeremos la opción de "básico", luego haremos clic en la opción salida que aparece en la pestaña que se desplegó.
+
+![icestudio6](https://user-images.githubusercontent.com/47976279/66580025-5a30e200-eb43-11e9-8cea-6b0b5c875bd8.png)
+
+Aparecerá una ventana donde nos pedirá ponerle un nombre a la salida en este caso se llamara "led".
+
+![icestudio7](https://user-images.githubusercontent.com/47976279/66580052-661ca400-eb43-11e9-9299-6ca147b253c6.png)
+
+Tras presionar **OK** se cerrara la ventana y aparecerá un componente el cual sera colocado sobre el área de trabajo haciendo clic.
+
+
+![icestudio8](https://user-images.githubusercontent.com/47976279/66580088-72086600-eb43-11e9-904f-10cb7c591757.png)
+
+La salida "led" se dejara activada (estado "1") por lo cual usaremos la opción "bit" , "1" lo que creara un bloque "bit" en "1"  que se ubicara en el área de trabajo
+
+![icestudio9](https://user-images.githubusercontent.com/47976279/66580116-7d5b9180-eb43-11e9-9a7c-bc9d82431f42.png)
+
+Ahora, pasando el ratón sobre la salida de cada caja y haciendo clic se puede crear una unión entre ambas; ademas en la caja de salida  se escogerá el puerto de salida (estos puertos son los mismos que están en físico en la BlackIceII, para la BlackIceMx es de la misma forma) para esto se usara el menú desplegable en la caja de salida.
+
+![icestudio10](https://user-images.githubusercontent.com/47976279/66580919-c8c26f80-eb44-11e9-8bb4-9266ae7c7053.png)
+
+Por ultimo en la opción de herramientas, se realizan los pasos de "verificar"(para saber si no hay errores), "sintetizar"(convertir a lenguaje maquina) y "cargar" (subir el archivo .bit a la fpga).
+
+![icestudio11](https://user-images.githubusercontent.com/47976279/66581691-2d31fe80-eb46-11e9-8ad3-63f214b1145c.png)
+
+
+**IMPORTANTE**: si estuvieran los drivers para la BlackIceMX en IceStudio, aquí ya acabaría todo y veríamos en la fpga el programa funcionando, ya que no es así, hay que realizar otros pasos [AQUI](https://github.com/edferoca/embebidos2019-2/wiki/instalación-herramientas-para-blackIce_mx##de_IceStudio_a_IceStorm) mostrados.
+
 ## Instalación de IceStorm y montar un ejemplo
 
 ## Nuestra primera prueba con la BlackIceMx
 
+### de IceStudio a IceStorm
+
 ## Fuentes
 * Descargar python : https://docs.aws.amazon.com/es_es/cli/latest/userguide/install-linux-python.html
 * Descargar Xclip : https://blog.desdelinux.net/xclip-manipulando-el-portapapeles-desde-la-linea-de-comandos/
-* IceSTudio: 
+* IceSTudio: https://icestudio.io
 * instalar paquetes .Appimage : https://ubunlog.com/instalar-paquete-appimage-ubuntu/
