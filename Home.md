@@ -1,1 +1,2 @@
-Welcome to the embebidos2019-2 wiki!
+* [Instalación de herramientas para blackIceMx](https://github.com/edferoca/embebidos2019-2/wiki/Instalaci%C3%B3n-herramientas-para-blackIce_mx)
+* [Pines de la BlackIceMX](https://github.com/edferoca/embebidos2019-2/wiki/Pines-de-la-BlackIceMX)
