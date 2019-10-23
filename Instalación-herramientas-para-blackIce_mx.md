@@ -1,4 +1,4 @@
-instalación de herramientas para blackIceMx 
+Instalación de herramientas para blackIceMx 
 ==========================
 A continuación usted encontrara una guiá básica para :
 * [Instalación de icestudio y primer proyecto ](https://github.com/edferoca/embebidos2019-2/wiki/instalación-herramientas-para-blackIce_mx#Instalación-de-iceStudio-y-primer-proyecto)
