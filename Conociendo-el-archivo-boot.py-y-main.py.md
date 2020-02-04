@@ -47,6 +47,8 @@ while True==True:
 	pin1.value(0)
 
 **Y el archivo boot.py**
+
+
 ​import network          #Necesaria para crear el punto de acceso
 from machine import Pin #Necesaria para controlar leds
 import webrepl          #Necesario para usar herramienta webrepl
