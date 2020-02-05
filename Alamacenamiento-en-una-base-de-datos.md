@@ -1,1 +1,0 @@
-Para que las raspberry reciba y almacene la información de los sensores en una base de datos es necesario instalar otras herramientas, particularmente Node-RED.
