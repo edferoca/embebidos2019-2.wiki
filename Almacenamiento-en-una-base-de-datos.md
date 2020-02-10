@@ -28,3 +28,19 @@ Luego, instalamos Mosquitto Broker:
 Confirmamos la instalación y esperamos a que concluya. De forma similar a Node-RED se configura para que se inicialize en cada encendido:
 
 `sudo systemctl enable mosquitto.service`
+
+Con todas las herramientas instaladas se crea el siguiente flujo en Node-RED:
+
+![writeMySQL](https://user-images.githubusercontent.com/20795212/74127102-a0588980-4ba7-11ea-9bce-48ebee7ceb2d.png)
+
+En este flujo el nodo "MQTT input" se subscribe a un Topic creado por el ESP32 y en el nodo de Función se agrega el siguinte código:
+
+`msg.topic = "INSERT INTO Sensores2(tiempo, transmilenio, estacion, peso) VALUES ("+msg.payload.time+","+msg.payload.transmilenio+","+msg.payload.estacion+","+msg.payload.peso+")";`
+
+`return msg;`
+
+Este se enváa a una tabla en la base de datos que ha sido creada y la cual se en encuentra conectada al nodo de MySQL. Así se envia y se guarda la infomación que llega desde el ESP32 en una base de datos dentro de la Raspberry Pi 3.
+
+
+
+
